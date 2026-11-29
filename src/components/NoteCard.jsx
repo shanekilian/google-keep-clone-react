@@ -81,6 +81,15 @@ function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
 
           {menuOpen && (
             <div className="options-modal">
+              <div className="option-item">Add label</div>
+              <div className="option-item">Add drawing</div>
+              <div className="option-item">Make a copy</div>
+              <div className="option-item">Show tick boxes</div>
+              <div className="option-item">Copy to Google Docs</div>
+              <div className="option-item">Version history</div>
+
+              <hr className="menu-devider" />
+
               <div
                 className="option-item"
                 onClick={() => {
@@ -90,12 +99,6 @@ function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
               >
                 Delete note
               </div>
-              <div className="option-item">Add label</div>
-              <div className="option-item">Add drawing</div>
-              <div className="option-item">Make a copy</div>
-              <div className="option-item">Show tick boxes</div>
-              <div className="option-item">Copy to Google Docs</div>
-              <div className="option-item">Version history</div>
             </div>
           )}
         </div>
