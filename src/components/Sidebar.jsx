@@ -18,7 +18,7 @@ function Sidebar({ activeTab, setActiveTab, shake, mobileOpen }) {
   return (
     <aside>
       <nav
-        className={`sidebar ${hovered ? "expanded" : ""} ${mobileOpen ? "mobile-open" : ""}`}
+        className={`sidebar ${hovered || mobileOpen ? "expanded" : ""} ${mobileOpen ? "mobile-open" : ""}`}
         onMouseEnter={() => setHovered(true)}
         onMouseLeave={() => setHovered(false)}
       >
