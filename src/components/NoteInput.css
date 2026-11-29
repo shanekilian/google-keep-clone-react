@@ -96,6 +96,7 @@
 .note-form-toolbar-left {
   display: flex;
   gap: 4px;
+  min-width: 0;
 }
 .note-form-toolbar-left i {
   cursor: pointer;
@@ -116,6 +117,7 @@
 }
 .note-form-toolbar button {
   border: none;
+  flex-shrink: 0;
   background: none;
   font-size: 14px;
   font-weight: 500;
@@ -158,5 +160,41 @@
   .note-bar,
   .note-form {
     width: 720px;
+  }
+}
+@media (max-width: 700px) {
+  .note-form {
+    position: relative;
+    padding: 12px 12px;
+  }
+
+  .note-form-toolbar-left {
+    flex: 1;
+    justify-content: space-between;
+    gap: 0;
+    margin-right: 8px;
+  }
+
+  .note-form-toolbar-left i {
+    width: clamp(20px, 6vw, 32px);
+    height: clamp(20px, 6vw, 32px);
+    font-size: clamp(15px, 4.4vw, 20px);
+    margin: 0;
+  }
+
+  .note-form-toolbar button {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+
+  .form-more {
+    position: static;
+  }
+  .form-more .options-modal {
+    top: 100%;
+    left: 0;
+    right: 0;
+    width: auto;
+    margin-top: 4px;
   }
 }
