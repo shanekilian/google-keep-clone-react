@@ -79,7 +79,7 @@ function NoteInput({ addNote }) {
           value={title}
           onChange={(e) => setTitle(e.target.value)}
         />
-        <i className="material-symbols-outlined">push_pin</i>
+        <i className="material-symbols-outlined">keep</i>
       </div>
 
       <textarea
@@ -99,7 +99,7 @@ function NoteInput({ addNote }) {
             palette
           </i>
           <i className="material-symbols-outlined" title="Remind me">
-            notification_add
+            add_alert
           </i>
           <i className="material-symbols-outlined" title="Collaboration">
             person_add
@@ -107,9 +107,7 @@ function NoteInput({ addNote }) {
           <i className="material-symbols-outlined" title="Add image">
             image
           </i>
-          <i className="material-symbols-outlined" title="Archive">
-            archive
-          </i>
+
           <div className="form-more" ref={moreRef}>
             <i
               className={`material-symbols-outlined ${menuOpen ? "menu-open" : ""}`}

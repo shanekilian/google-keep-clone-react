@@ -64,7 +64,7 @@ function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
 
       <div className="card-toolbar">
         <i className="material-symbols-outlined">palette</i>
-        <i className="material-symbols-outlined">notification_add</i>
+        <i className="material-symbols-outlined">add_alert</i>
         <i className="material-symbols-outlined">person_add</i>
         <i className="material-symbols-outlined">image</i>
         <i className="material-symbols-outlined" onClick={handleArchiveClick}>

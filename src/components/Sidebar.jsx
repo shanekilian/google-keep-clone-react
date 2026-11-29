@@ -33,7 +33,7 @@ function Sidebar({ activeTab, setActiveTab, shake, mobileOpen }) {
           </div>
           <div className="sidebar-item">
             <i className="material-symbols-outlined">add_alert</i>
-            <span>Reminder</span>
+            <span>Reminders</span>
           </div>
           <div className="sidebar-item">
             <i className="material-symbols-outlined">edit</i>
