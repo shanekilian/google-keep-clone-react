@@ -100,4 +100,18 @@ main {
     width: auto;
     margin: 0 10px;
   }
+  .note-dashboard {
+    margin: 32px 0;
+  }
+  .note-dashboard i {
+    height: 96px;
+    width: 96px;
+    font-size: 96px;
+    margin: 16px;
+  }
+  .note-dashboard span {
+    font-size: clamp(13px, 5vw, 22px);
+    white-space: nowrap;
+    text-align: center;
+  }
 }
