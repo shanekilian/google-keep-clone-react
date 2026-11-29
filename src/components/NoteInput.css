@@ -9,7 +9,7 @@
   border: 1px solid rgb(219, 220, 224);
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
   border-radius: 8px;
-  margin: 32px 180px 16px 180px;
+  margin: 32px auto 16px auto;
 }
 .note-input {
   flex: 1;
@@ -45,7 +45,7 @@
 
 .note-form {
   width: 600px;
-  margin: 32px 180px 16px 180px;
+  margin: 32px auto 16px auto;
   border: 1px solid rgb(219, 220, 224);
   border-radius: 8px;
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
@@ -152,5 +152,11 @@
   .note-bar,
   .note-form {
     width: 90%;
+  }
+}
+@media (min-width: 1920px) {
+  .note-bar,
+  .note-form {
+    width: 720px;
   }
 }

@@ -6,6 +6,7 @@ const GAP = 8;
 
 function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [touchActive, setTouchActive] = useState(false);
   const menuRef = useRef(null);
   const cardRef = useRef(null);
 
@@ -37,6 +38,18 @@ function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
     return () => document.removeEventListener("mousedown", handleClickOutside);
   }, [menuOpen]);
 
+  useEffect(() => {
+    function handleTap(event) {
+      if (!window.matchMedia("(hover: none)").matches) return;
+      const tappedInsideThisCard =
+        cardRef.current && cardRef.current.contains(event.target);
+      setTouchActive(tappedInsideThisCard);
+    }
+
+    document.addEventListener("click", handleTap);
+    return () => document.removeEventListener("click", handleTap);
+  }, []);
+
   function handleArchiveClick(event) {
     const card = event.currentTarget.closest("[data-note-id]");
     onArchiveRequest(note, card.getBoundingClientRect());
@@ -45,7 +58,7 @@ function NoteCard({ note, deleteNote, onArchiveRequest, togglePin }) {
   return (
     <div
       ref={cardRef}
-      className={`note-card ${menuOpen ? "menu-open" : ""}`}
+      className={`note-card ${menuOpen ? "menu-open" : ""} ${touchActive ? "touch-active" : ""}`}
       data-note-id={note.id}
     >
       <div className="card-checkbox">

@@ -122,7 +122,7 @@ i {
   }
 }
 @media (max-width: 480px) {
-  .top-navbar-right i[title="Google apps"] {
+  .top-navbar-right i[title="Google Apps"] {
     display: none;
   }
   .top-navbar-right i[title="Refresh"] {
@@ -137,6 +137,14 @@ i {
     width: auto;
   }
   .top-navbar-left span {
+    display: none;
+  }
+  .top-navbar-right {
+    width: auto;
+  }
+}
+@media (max-width: 340px) {
+  .top-navbar-right i[title="List View"] {
     display: none;
   }
 }
